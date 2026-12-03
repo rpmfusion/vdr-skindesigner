@@ -5,7 +5,7 @@
 Name:           vdr-skindesigner
 Epoch:          1
 Version:        1.3.1
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        VDR skin engine for skins written in XML
 License:        GPL-2.0-or-later
 URL:            https://gitlab.com/kamel5/skindesigner
@@ -155,6 +155,9 @@ test -x %{buildroot}%{vdr_libdir}/%{sname}/scripts/vdrstats.default
 %{_libdir}/pkgconfig/libskindesignerapi.pc
 
 %changelog
+* Thu Dec 03 2026 Martin Gansser <martinkg@fedoraproject.org> - 1:1.3.1-2
+- Rebuilt for new VDR 2.8.4 API version 14
+
 * Sun Sep 27 2026 Dirk Nehring <dnehring@gmx.net> - 1:1.3.1-1
 - Update to 1.3.1
 - Install the themes into /etc/vdr/themes, where stock VDR looks for them;
